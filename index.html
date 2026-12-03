@@ -3,35 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nutrileap – Mycoleaf Moringa Leaf Powder</title>
-<meta name="description" content="Nutrileap Mycoleaf: 100% pure moringa leaflet powder, low-heat dehydrated and lab tested. Farm-to-formulation traceability.">
-<meta name="theme-color" content="#17492a">
+<title>PARNIX – Pure Leaf Powders from Partner Farms</title>
+<meta name="description" content="PARNIX: Mycoleaf moringa, pudina (mint) and curry leaf powders. 100% pure leaves, low-heat dehydrated, lab-tested, from vetted partner farms.">
+<meta name="theme-color" content="#0f301c">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2317492a'/><g fill='%23f6c64f'><ellipse cx='22' cy='26' rx='9' ry='5' transform='rotate(-30 22 26)'/><ellipse cx='42' cy='26' rx='9' ry='5' transform='rotate(30 42 26)'/><ellipse cx='21' cy='42' rx='9' ry='5' transform='rotate(-30 21 42)'/><ellipse cx='43' cy='42' rx='9' ry='5' transform='rotate(30 43 42)'/></g><path d='M32 54V12' stroke='%23f6c64f' stroke-width='3'/></svg>">
 <style>
-/* ============ THEME (from the Nutrileap mock) ============ */
+/* ============ THEME ============ */
 :root{
-  --bg:#fbf6ea; --card:#fffdf8; --ink:#1c2b1e; --mut:#5a6657;
-  --g:#17492a; --g2:#0f301c; --lf:#4c9a3f; --sun:#e9a30f; --sun-l:#f6c64f; --ln:#eadfc6;
+  --bg:#fbf6ea; --card:#fffdf8; --ink:#1c2b1e; --mut:#5a6657; --ln:#eadfc6;
+  --g:#17492a; --g2:#0f301c; --lf:#4c9a3f; --sun:#e9a30f; --sun-l:#f6c64f;
   --r:18px; --shadow:0 10px 30px rgba(23,73,42,.10);
   --serif:Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a12;--card:#17251a;--ink:#f0f2e6;--mut:#aab8a6;--g:#9fdc86;--lf:#78c25f;--ln:#2a3b2d;--shadow:0 10px 30px rgba(0,0,0,.35)}}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a12;--card:#17251a;--ink:#f0f2e6;--mut:#aab8a6;--ln:#2a3b2d;--g:#9fdc86;--lf:#78c25f;--shadow:0 10px 30px rgba(0,0,0,.35)}}
 *,*:before,*:after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom,0)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
 .w{max-width:1040px;margin:0 auto;padding:0 20px}
 h1,h2,h3{font-family:var(--serif);font-weight:normal;line-height:1.15;margin:0 0 .4em}
 h2{font-size:clamp(1.6rem,4vw,2rem);color:var(--g)}
-.lead{color:var(--mut);max-width:36em;margin:0 0 24px}
+.lead{color:var(--mut);max-width:38em;margin:0 0 24px}
 section{padding:44px 0}
 
 /* ============ HEADER ============ */
-header.top{position:sticky;top:0;z-index:50;background:var(--g2);color:#fff;padding-top:env(safe-area-inset-top,0)}
+header.top{position:sticky;top:0;z-index:50;background:#0f301c;color:#fff;padding-top:env(safe-area-inset-top,0)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:62px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:1.2rem var(--serif);letter-spacing:.04em}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:1.25rem var(--serif);letter-spacing:.12em}
 .logo svg{width:26px;height:34px;color:var(--sun-l)}
 .links{display:flex;gap:4px}
 .links a{padding:8px 14px;border-radius:999px;text-decoration:none;font-size:.92rem;color:#cfe0c8;transition:.2s}
@@ -45,33 +45,55 @@ header.top{position:sticky;top:0;z-index:50;background:var(--g2);color:#fff;padd
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
 /* ============ HERO ============ */
-.hero{background:radial-gradient(circle at 80% 20%,#f3d98a 0,#f3d98a00 45%),linear-gradient(160deg,#17492a,#0f301c);color:#fff;padding:44px 0 60px;position:relative;overflow:hidden}
-.hero .w{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center;position:relative}
+.hero{--h1:#17492a;--h2:#0f301c;background:radial-gradient(circle at 80% 20%,#f3d98a 0,#f3d98a00 45%),linear-gradient(160deg,var(--h1),var(--h2));color:#fff;padding:44px 0 60px;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;position:relative}
 .tag{display:inline-block;border:1px solid #ffffff66;border-radius:999px;padding:4px 14px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase}
-.hero h1{font-size:clamp(2.3rem,6vw,3.7rem);margin-top:14px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);margin-top:14px}
 .hero h1 em{color:var(--sun-l);font-style:normal}
 .hero p{max-width:30em;opacity:.93}
-.pouch{width:100%;max-width:300px;margin:auto;border-radius:16px;filter:drop-shadow(0 16px 20px #0007);transform:rotate(2deg)}
+.pouch{width:100%;max-width:300px;margin:auto;border-radius:14px;filter:drop-shadow(0 16px 20px #0007);transform:rotate(2deg)}
+.trio{position:relative;height:340px;max-width:420px;width:100%;margin:auto}
+.trio img{position:absolute;width:52%;border-radius:12px;filter:drop-shadow(0 14px 18px #0008);top:50%;left:50%}
+.trio img:nth-child(1){transform:translate(-112%,-46%) rotate(-8deg)}
+.trio img:nth-child(2){transform:translate(12%,-46%) rotate(8deg)}
+.trio img:nth-child(3){transform:translate(-50%,-52%);z-index:2;width:56%}
 .sp{position:absolute;opacity:.16;width:150px;height:255px;color:#fff;pointer-events:none}
 .sp.a{left:-30px;bottom:-40px;transform:rotate(30deg)}
 .sp.b{right:38%;top:-40px;transform:rotate(-140deg)}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 .badges span{font-size:.8rem;background:#ffffff1a;border:1px solid #ffffff33;border-radius:999px;padding:5px 12px}
 
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:#251a00;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 .95rem var(--sans);margin:6px 8px 0 0;transition:.2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--sun);color:#251a00;padding:12px 22px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font:700 .95rem var(--sans);margin:6px 8px 0 0;transition:.2s}
 .btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
 .btn.o{background:none;color:#fff;border:2px solid #ffffffaa}
-.btn.g{background:var(--g);color:var(--bg)}
 .btn.line{background:none;color:var(--g);border:2px solid var(--ln)}
 
-/* ============ CARDS & GRIDS ============ */
+/* ============ CARDS ============ */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
 @media(min-width:900px){.grid.five{grid-template-columns:repeat(5,1fr)}}
 .c{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:16px}
-.c img{width:100%;height:140px;border-radius:12px;margin-bottom:10px;object-fit:cover}
+.c>img,.c>.ph{width:100%;height:140px;border-radius:12px;margin-bottom:10px;object-fit:cover}
 .c b{color:var(--g);display:block}
-.c span.t{display:block;color:var(--mut);font-size:.92rem}
+.c .t{display:block;color:var(--mut);font-size:.92rem}
+.c.why{border-left:5px solid var(--lf)}
 .n{font:700 1.25rem var(--serif);color:var(--sun)}
+.ph{display:grid;place-items:center;background:repeating-linear-gradient(135deg,#efe7d3 0 14px,#e9dfc8 14px 28px);color:#8f8466;font-size:.8rem;text-align:center}
+.ph svg{width:36px;height:60px;color:#b6a983;margin:0 auto 2px;display:block}
+
+/* Product cards */
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.p{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:.25s}
+.p:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.p .img{aspect-ratio:3/4;position:relative;background:#efe9dc;overflow:hidden}
+.p .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.p .pill{position:absolute;top:12px;left:12px;background:var(--card);color:var(--g);font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:999px}
+.p .body{padding:16px;display:flex;flex-direction:column;gap:2px;flex:1}
+.p .line{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--lf);font-weight:600}
+.p h3{font-size:1.2rem;margin:0;color:var(--g)}
+.p .sub{color:var(--mut);font-size:.88rem;flex:1}
+.p .foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:.9rem}
+.price{font-weight:700}
+.more{color:var(--lf);font-weight:600}
 
 /* Nutrition bars */
 .bars{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:18px}
@@ -89,107 +111,85 @@ header.top{position:sticky;top:0;z-index:50;background:var(--g2);color:#fff;padd
 .cta h2{color:#fff;margin:0}
 .cta p{margin:6px 0 0;opacity:.85}
 
-/* ============ CATALOGUE ============ */
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.chip{padding:8px 16px;border-radius:999px;border:1px solid var(--ln);background:var(--card);color:var(--mut);font:.88rem var(--sans);cursor:pointer;transition:.2s}
-.chip.active,.chip:hover{border-color:var(--g);color:var(--g);background:color-mix(in srgb,var(--lf) 12%,var(--card))}
-.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
-.p{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:.25s}
-.p:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.p .img{aspect-ratio:1/1;position:relative;background:#efe7d3}
-.p .img img{width:100%;height:100%;object-fit:cover}
-.p .pill{position:absolute;top:12px;left:12px;background:var(--card);color:var(--g);font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:999px}
-.p .pill.soon{background:var(--sun);color:#251a00}
-.p .body{padding:16px;display:flex;flex-direction:column;gap:4px;flex:1}
-.p h3{font-size:1.15rem;margin:0;color:var(--g)}
-.p .sub{color:var(--mut);font-size:.88rem;flex:1}
-.p .foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:.9rem}
-.price{font-weight:700;color:var(--ink)}
-.more{color:var(--lf);font-weight:600}
-.ph{width:100%;height:100%;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#efe7d3 0 14px,#e9dfc8 14px 28px);color:#8f8466;font-size:.82rem;text-align:center}
-.ph svg{width:44px;height:70px;color:#b6a983;margin:0 auto 4px;display:block}
-
-/* Modal */
-.modal{position:fixed;inset:0;background:rgba(10,25,15,.55);display:none;align-items:flex-end;justify-content:center;z-index:100}
-.modal.open{display:flex}
-.box{background:var(--card);width:100%;max-width:680px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;position:relative;animation:up .3s ease}
-@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
-@media(min-width:720px){.modal{align-items:center;padding:20px}.box{border-radius:22px}}
-.box .hd{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:24px 24px 0}
-.box .hd .img{border-radius:14px;overflow:hidden;aspect-ratio:1;background:#efe7d3}
-.box .hd .img img{width:100%;height:100%;object-fit:cover}
-.box .bd{padding:18px 24px 26px}
-.box ul{margin:8px 0 0;padding-left:18px;color:var(--mut)}
-.box li{margin:3px 0}
-.meta{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.meta span{font-size:.8rem;border:1px solid var(--ln);border-radius:999px;padding:3px 10px;color:var(--mut)}
-.x{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);font-size:1.3rem;cursor:pointer;box-shadow:var(--shadow)}
-
+.crumb{font-size:.88rem;color:var(--mut);padding:14px 0 0}
+.crumb a{color:var(--lf);text-decoration:none;font-weight:600}
+.buybar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:18px}
+.buybar .price{font-size:1.4rem;color:#fff}
+.buybar small{opacity:.8}
 
 /* ============ ABOUT ============ */
 .about{padding:26px}
 .quote{font:1.25rem/1.5 var(--serif);color:var(--g);margin:0 0 14px}
 .pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .pills span{background:var(--g);color:var(--bg);padding:6px 14px;border-radius:999px;font-size:.85rem}
-.promise{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px}
+.promise{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
 .promise .c{display:flex;gap:14px;align-items:flex-start}
 .ic{flex:none;width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--lf) 16%,var(--card));color:var(--g);display:grid;place-items:center}
 .ic svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
 /* ============ CONTACT ============ */
-.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.contacts a,.contacts div.cc{display:flex;gap:14px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:18px;transition:.2s}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.contacts a,.contacts .cc{display:flex;gap:14px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:18px;transition:.2s}
 .contacts a:hover{border-color:var(--lf)}
 .contacts small{display:block;color:var(--mut);font-size:.78rem}
+.contacts b{font-size:1.1rem;font-weight:600}
+.qrbox{display:flex;gap:22px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:22px;margin-top:28px}
+.qrbox img{width:160px;height:160px;border-radius:10px;background:#fff;padding:4px}
+.qrbox h3{color:var(--g);margin-bottom:6px}
+.qrbox p{margin:0;color:var(--mut)}
 
-footer{background:var(--g2);color:#cfe0c8;padding:26px 0;font-size:.86rem;margin-top:20px}
+footer{background:#0f301c;color:#cfe0c8;padding:26px 0;font-size:.86rem;margin-top:20px}
 footer .w{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 
-.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0));width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:60}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0));height:54px;padding:0 20px 0 16px;border-radius:999px;background:var(--sun);color:#251a00;display:flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:60}
+.fab svg{width:22px;height:22px}
 
 /* ============ MOBILE ============ */
 @media(max-width:760px){
   .menu{display:block}
-  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--g2);padding:8px 16px 16px;display:none;border-top:1px solid #ffffff1a}
+  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#0f301c;padding:8px 16px 16px;display:none;border-top:1px solid #ffffff1a}
   .links.open{display:flex}
   .links a{padding:12px 14px}
   .hero{padding:34px 0 48px}
   .hero .w{grid-template-columns:1fr;text-align:center}
   .hero p{margin-left:auto;margin-right:auto}
-  .badges{justify-content:center}
+  .badges,.buybar{justify-content:center}
   .pouch{max-width:230px}
+  .trio{height:250px;max-width:330px}
+  .trio img{width:44%}
+  .trio img:nth-child(3){width:50%}
+  .trio img:nth-child(1){transform:translate(-104%,-46%) rotate(-8deg)}
+  .trio img:nth-child(2){transform:translate(4%,-46%) rotate(8deg)}
   .row{grid-template-columns:130px 1fr}
   section{padding:36px 0}
   .cta{padding:26px}
   .grid{grid-template-columns:1fr 1fr;gap:12px}
   .c{padding:12px}
-  .c img{height:110px}
-  .c span.t{font-size:.86rem}
+  .c>img,.c>.ph{height:110px}
+  .c .t{font-size:.86rem}
   .products{grid-template-columns:1fr 1fr;gap:12px}
   .p .body{padding:12px}
-  .p h3{font-size:1.02rem}
-  .box .hd{grid-template-columns:120px 1fr;gap:14px;padding:20px 20px 0}
-  .box .hd .img{max-width:none}
-  .box .bd{padding:14px 20px 24px}
+  .p h3{font-size:1.05rem}
+  .contacts{grid-template-columns:1fr}
   footer{padding-bottom:90px}
 }
+@media(max-width:380px){.products{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="sprig" viewBox="0 0 100 170"><path d="M50 165V10" stroke="currentColor" stroke-width="3" fill="none"/>
-<g fill="currentColor"><ellipse cx="30" cy="35" rx="16" ry="8" transform="rotate(-30 30 35)"/><ellipse cx="70" cy="35" rx="16" ry="8" transform="rotate(30 70 35)"/>
-<ellipse cx="28" cy="70" rx="17" ry="8" transform="rotate(-30 28 70)"/><ellipse cx="72" cy="70" rx="17" ry="8" transform="rotate(30 72 70)"/>
-<ellipse cx="26" cy="108" rx="18" ry="9" transform="rotate(-30 26 108)"/><ellipse cx="74" cy="108" rx="18" ry="9" transform="rotate(30 74 108)"/>
-<ellipse cx="50" cy="12" rx="8" ry="12"/></g></symbol>
+<symbol id="moringa-leaf" viewBox="0 0 100 170"><path d="M50 165V10" stroke="currentColor" stroke-width="3" fill="none"/><g fill="currentColor"><ellipse cx="30" cy="35" rx="16" ry="8" transform="rotate(-30 30 35)"/><ellipse cx="70" cy="35" rx="16" ry="8" transform="rotate(30 70 35)"/><ellipse cx="28" cy="70" rx="17" ry="8" transform="rotate(-30 28 70)"/><ellipse cx="72" cy="70" rx="17" ry="8" transform="rotate(30 72 70)"/><ellipse cx="26" cy="108" rx="18" ry="9" transform="rotate(-30 26 108)"/><ellipse cx="74" cy="108" rx="18" ry="9" transform="rotate(30 74 108)"/><ellipse cx="50" cy="12" rx="8" ry="12"/></g></symbol>
+<symbol id="mint-leaf" viewBox="0 0 100 170"><path d="M50 165V14" stroke="currentColor" stroke-width="3" fill="none"/><g fill="currentColor"><ellipse cx="50" cy="22" rx="13" ry="18"/><ellipse cx="29" cy="60" rx="17" ry="11" transform="rotate(40 29 60)"/><ellipse cx="71" cy="60" rx="17" ry="11" transform="rotate(-40 71 60)"/><ellipse cx="29" cy="100" rx="17" ry="11" transform="rotate(40 29 100)"/><ellipse cx="71" cy="100" rx="17" ry="11" transform="rotate(-40 71 100)"/><ellipse cx="29" cy="138" rx="17" ry="11" transform="rotate(40 29 138)"/><ellipse cx="71" cy="138" rx="17" ry="11" transform="rotate(-40 71 138)"/></g></symbol>
+<symbol id="curry-leaf" viewBox="0 0 100 170"><path d="M50 165V12" stroke="currentColor" stroke-width="3" fill="none"/><g fill="currentColor"><ellipse cx="50" cy="16" rx="8" ry="15"/><ellipse cx="30" cy="45" rx="20" ry="7.5" transform="rotate(35 30 45)"/><ellipse cx="70" cy="45" rx="20" ry="7.5" transform="rotate(-35 70 45)"/><ellipse cx="30" cy="75" rx="20" ry="7.5" transform="rotate(35 30 75)"/><ellipse cx="70" cy="75" rx="20" ry="7.5" transform="rotate(-35 70 75)"/><ellipse cx="30" cy="105" rx="20" ry="7.5" transform="rotate(35 30 105)"/><ellipse cx="70" cy="105" rx="20" ry="7.5" transform="rotate(-35 70 105)"/><ellipse cx="30" cy="135" rx="20" ry="7.5" transform="rotate(35 30 135)"/><ellipse cx="70" cy="135" rx="20" ry="7.5" transform="rotate(-35 70 135)"/></g></symbol>
 <symbol id="moringa" viewBox="0 0 30 30"><path d="M3 15h24a12 11 0 0 1-24 0z" fill="#8a5a2b"/><path d="M6 15q9-12 18 0z" fill="#5da64a"/></symbol>
 <symbol id="spinach" viewBox="0 0 30 30"><path d="M5 25C3 10 12 3 26 4c1 13-6 22-21 21z" fill="#2f7a35"/><path d="M5 25L20 10" stroke="#9fd48a" stroke-width="1.5"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </defs></svg>
 
 <header class="top">
   <div class="w nav">
-    <a href="#home" class="logo"><svg><use href="#sprig"/></svg>NUTRILEAP</a>
+    <a href="#home" class="logo"><svg><use href="#moringa-leaf"/></svg>PARNIX</a>
     <button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <nav class="links">
       <a href="#home" data-page="home">Home</a>
@@ -204,34 +204,221 @@ footer .w{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 <!-- ======================= HOME ======================= -->
 <div class="page" id="page-home">
   <div class="hero">
-    <svg class="sp a"><use href="#sprig"/></svg><svg class="sp b"><use href="#sprig"/></svg>
+    <svg class="sp a"><use href="#moringa-leaf"/></svg><svg class="sp b"><use href="#curry-leaf"/></svg>
     <div class="w">
       <div>
-        <span class="tag">Nutrileap · Farm-fresh nutrition</span>
+        <span class="tag">PARNIX · Farm-fresh nutrition</span>
         <h1>Take the <em>leap</em> to greener days.</h1>
-        <p>Mycoleaf™ is 100% moringa leaflet powder, gently dried at low heat and sieved fine, so every spoon stays bright green and smooth.</p>
-        <a class="btn" href="#products">View products →</a><a class="btn o" href="#nutrition">See the nutrition</a>
-        <div class="badges"><span>Low-heat dehydrated</span><span>100% pure leaflets</span><span>Lab-tested purity</span></div>
+        <p>Pure, single-ingredient leaf powders from vetted partner farms: gently low-heat dried and sieved fine, so the colour, aroma and goodness stay in every spoon.</p>
+        <a class="btn" href="#products">Explore our range →</a><a class="btn o" href="#about">About PARNIX</a>
+        <div class="badges"><span>Low-heat dehydrated</span><span>100% pure leaves</span><span>Lab-tested purity</span></div>
       </div>
-      <img class="pouch" src="images/mycoleaf-pouch.jpg" alt="Nutrileap Mycoleaf Dehydrated Moringa Leaf Powder pouch, 200 g">
+      <div class="trio" id="trio"></div>
     </div>
   </div>
 
   <section><div class="w">
-    <h2>From our partner farms</h2>
-    <p class="lead">Five careful steps between the tree and your spoon.</p>
-    <div class="grid five">
-      <div class="c"><img src="images/farm-harvest.jpg" alt="Fresh moringa leaves" loading="lazy"><span class="n">01</span><b>Dawn harvest</b><span class="t">Tender leaflets picked in the cool morning hours.</span></div>
-      <div class="c"><img src="images/farm-destalk.jpg" alt="Moringa leaflets being de-stalked" loading="lazy"><span class="n">02</span><b>Wash &amp; de-stalk</b><span class="t">Rinsed clean, stalks removed, leaflets drained.</span></div>
-      <div class="c"><img src="images/farm-drying.jpg" alt="Dried moringa leaves in a wooden bowl" loading="lazy" style="object-fit:contain;background:#fff"><span class="n">03</span><b>Low-heat drying</b><span class="t">Gently low-heat dried until crisp.</span></div>
-      <div class="c"><img src="images/farm-sieving.jpg" alt="Fine moringa powder in a wooden bowl" loading="lazy"><span class="n">04</span><b>Fine sieving</b><span class="t">Ground, cooled and sieved to a silky texture.</span></div>
-      <div class="c"><img src="images/mycoleaf-pouch.jpg" alt="Nutrileap Mycoleaf pouch" loading="lazy" style="object-fit:contain;background:#efe9dc"><span class="n">05</span><b>Packed airtight</b><span class="t">Sealed in a pouch that guards against moisture and light.</span></div>
-    </div>
+    <h2>Our range</h2>
+    <p class="lead">Everyday nutrition and kitchen essentials, each made from just one ingredient.</p>
+    <div class="products" id="home-products"></div>
   </div></section>
 
+  <section style="padding-top:0"><div class="w">
+    <h2>From our partner farms</h2>
+    <p class="lead">The same careful process for every PARNIX powder.</p>
+    <div class="grid five" id="home-process"></div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="w">
+    <div class="cta">
+      <div><h2>Ready to take the leap?</h2><p>Questions, feedback on a sample, or want to order? Give us a call.</p></div>
+      <a class="btn" href="#contact">Contact us</a>
+    </div>
+  </div></section>
+</div>
+
+<!-- ======================= PRODUCTS ======================= -->
+<div class="page" id="page-products">
+  <section><div class="w">
+    <h2>Our products</h2>
+    <p class="lead">Clean, traceable leaf powders from vetted partner farms. Tap a product to see how it's made and ways to use it.</p>
+    <div class="products" id="grid"></div>
+  </div></section>
+</div>
+
+<!-- ======================= PRODUCT DETAIL (filled by script) ======================= -->
+<div class="page" id="page-product"></div>
+
+<!-- ======================= ABOUT ======================= -->
+<div class="page" id="page-about">
+  <section><div class="w">
+    <h2>About PARNIX</h2>
+    <div class="c about">
+      <p class="quote">We bridge the gap between clean agriculture and modern nutritional science, built on institutional rigor and deep-rooted trust.</p>
+      <p>Founded by a multidisciplinary team uniting doctoral-level R&amp;D and engineering precision with an experienced member in finance and SME banking, we approach everyday wellness with uncompromising governance, scalability, and quality control.</p>
+      <p>As farmers at heart, we understand what true raw-material integrity looks like. Rather than mass-procuring, we partner directly with vetted farms to source clean, nutrient-dense ingredients. Every batch is backed by full farm-to-formulation traceability, validated efficacy, and clean-label transparency.</p>
+      <div class="pills"><span>Farm-to-formulation traceability</span><span>Validated efficacy</span><span>Clean-label transparency</span></div>
+    </div>
+    <div class="promise">
+      <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/></svg></div><div><b>Low-heat dehydrated</b><span class="t">Gentle drying keeps colour, aroma and nutrients intact.</span></div></div>
+      <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22V10M12 10c0-4 3-7 8-7 0 5-3 8-8 7zM12 13c0-3-2.5-5.5-7-5.5 0 4 2.5 6 7 5.5z"/></svg></div><div><b>100% pure leaves</b><span class="t">Single-ingredient powders. No stalks, fillers or additives.</span></div></div>
+      <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7 15h10"/></svg></div><div><b>Lab-tested purity</b><span class="t">Every batch checked before it reaches you.</span></div></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ======================= CONTACT ======================= -->
+<div class="page" id="page-contact">
+  <section><div class="w">
+    <h2>Contact us</h2>
+    <p class="lead">Questions, feedback on the sample, or want to order? Call us:</p>
+    <div class="contacts" id="contacts"></div>
+    <div class="qrbox">
+      <img src="images/qr-parnix.png" alt="QR code for the PARNIX website">
+      <div><h3>Scan &amp; share</h3><p>Scan this code to explore PARNIX on your phone, or share it with family and friends.</p></div>
+    </div>
+  </div></section>
+</div>
+</main>
+
+<footer><div class="w">
+  <span>© <span id="yr"></span> PARNIX · Mycoleaf™ · PARNIX Culinary</span>
+  <span>Store airtight in a cool, dry place and use within 6 months.</span>
+</div></footer>
+
+<a class="fab" id="fab" href="#contact" aria-label="Call to order"><svg><use href="#phone"/></svg>Call to order</a>
+
+<script>
+/* =====================================================================
+   EDIT YOUR DETAILS HERE
+   ===================================================================== */
+const BUSINESS = {
+  name: "PARNIX",
+  phones: ["+91 99862 48364", "+91 99646 44072", "+91 98806 68856"],
+  whatsapp: "",      // optional: e.g. "919986248364" adds WhatsApp order buttons
+  email: ""          // optional: e.g. "hello@parnix.in" adds an email card
+};
+
+/* Each product gets its own page at #product/<id>.
+   image paths point into the images/ folder; "" shows a leaf placeholder. */
+const PRODUCTS = [
+  {
+    id: "mycoleaf",
+    name: "Mycoleaf™",
+    line: "PARNIX",
+    subtitle: "Dehydrated Moringa Leaf Powder",
+    category: "Superfood",
+    size: "200 g pouch",
+    price: "",                         // e.g. "₹ 299" — leave "" to hide
+    image: "images/mycoleaf-pouch.jpg",
+    leaf: "moringa-leaf",
+    theme: { h1:"#17492a", h2:"#0f301c", lf:"#4c9a3f" },
+    hero: { tag:"PARNIX · Farm-fresh nutrition", title:"Take the <em>leap</em> to greener days.",
+            text:"Mycoleaf™ is 100% moringa leaflet powder, gently dried at low heat and sieved fine, so every spoon stays bright green and smooth." },
+    process: [
+      { img:"images/farm-harvest.jpg",  title:"Dawn harvest",    text:"Tender leaflets picked in the cool morning hours." },
+      { img:"images/farm-destalk.jpg",  title:"Wash & de-stalk", text:"Rinsed clean, stalks removed, leaflets drained." },
+      { img:"images/farm-drying.jpg",   title:"Low-heat drying", text:"Gently low-heat dried until crisp.", contain:true },
+      { img:"images/farm-sieving.jpg",  title:"Fine sieving",    text:"Ground, cooled and sieved to a silky texture." },
+      { img:"images/mycoleaf-pouch-2.jpg", title:"Packed airtight", text:"Sealed in a pouch that guards against moisture and light.", contain:true }
+    ],
+    why: [
+      { title:"100% pure leaflets", text:"Only Moringa oleifera leaflets. No stalks or fillers." },
+      { title:"Low-heat dehydrated", text:"Keeps the bright green colour and nutrients." },
+      { title:"Culinary & smoothie superfood", text:"Easy to add to everyday Indian cooking." }
+    ],
+    nutrition: true,
+    uses: [
+      { img:"images/use-tea.jpg",        title:"Moringa tea",          text:"Steep ½ tsp in hot water for 3–5 minutes, strain if you like, add honey or lemon." },
+      { img:"images/use-dal-sambar.jpg", title:"Dal & Sambar",         text:"Stir in ½ tsp at the end of cooking." },
+      { img:"images/use-soups.jpg",      title:"Soups",                text:"Finish a bowl with a pinch of green." },
+      { img:"images/use-smoothies.jpg",  title:"Smoothies",            text:"Blend 1 tsp with banana, mango or yogurt." },
+      { img:"images/use-dosa-idli.jpg",  title:"Dosa & Idli batter",   text:"Mix into the batter before fermenting or cooking." },
+      { img:"images/use-stir-fry.jpg",   title:"Vegetable stir-fry",   text:"Sprinkle over just before serving." },
+      { img:"images/use-chutney.jpg",    title:"Chutney & dips",       text:"Blend into coconut chutney or curd dips." }
+    ]
+  },
+  {
+    id: "pudina",
+    name: "Pudina Powder",
+    line: "PARNIX Culinary",
+    subtitle: "Dehydrated Mint Leaves Powder",
+    category: "Culinary",
+    size: "200 g pouch",
+    price: "",
+    image: "images/pudina-pouch.jpg",
+    leaf: "mint-leaf",
+    theme: { h1:"#0e5a4a", h2:"#0a3a30", lf:"#127a62" },
+    hero: { tag:"PARNIX Culinary · Farm-fresh flavour", title:"A burst of <em>fresh mint</em>, ready when you are.",
+            text:"PARNIX Pudina Powder is made from mint leaves, gently low-heat dried and sieved fine, so the cool, fresh aroma is there whenever you need it." },
+    process: [],
+    why: [
+      { title:"Cooling freshness", text:"Low-heat drying helps keep the natural aroma." },
+      { title:"100% mint leaves",  text:"A single-ingredient powder, with nothing added." },
+      { title:"Always ready",      text:"Fresh-mint flavour without the wilting." }
+    ],
+    uses: [
+      { img:"images/pudina-cooling-drinks.jpg", title:"Cooling drinks", text:"Mix into mojitos and lemonade." },
+      { img:"", title:"Parathas",       text:"Knead into the dough for fresh flavour." },        // TODO: licensed photo
+      { img:"images/use-tomato-soup.jpg", title:"Soups", text:"Stir in just before serving for a fresh lift." },
+      { img:"", title:"Curries & dals", text:"Sprinkle on top as a fragrant garnish." }          // TODO: licensed photo
+    ]
+  },
+  {
+    id: "curry-leaf",
+    name: "Curry Leaf Powder",
+    line: "PARNIX Culinary",
+    subtitle: "Dehydrated Curry Leaves Powder",
+    category: "Culinary",
+    size: "200 g pouch",
+    price: "",
+    image: "images/curry-leaf-pouch.jpg",
+    leaf: "curry-leaf",
+    theme: { h1:"#17492a", h2:"#0f301c", lf:"#2f7a35" },
+    hero: { tag:"PARNIX Culinary · Farm-fresh flavour", title:"Real <em>curry leaf</em> aroma in every spoon.",
+            text:"PARNIX Curry Leaf Powder is made from carefully selected curry leaves, gently low-heat dried and sieved fine, so the fragrance of fresh kadi patta stays vivid." },
+    process: [
+      { img:"images/curry-leaf-fresh.jpg",  title:"Fresh picking",   text:"Tender curry leaves picked from our partner farms." },
+      { img:"images/curry-leaf-sprig.jpg",  title:"Wash & de-stalk", text:"Rinsed clean and stripped from the stalks." },
+      { img:"images/curry-leaf-dried.jpg",  title:"Low-heat drying", text:"Gently dried at low heat until crisp." },
+      { img:"images/curry-leaf-powder.jpg", title:"Fine sieving",    text:"Ground, cooled and sieved to a silky texture." },
+      { img:"images/curry-leaf-pouch-2.jpg", title:"Packed airtight", text:"Sealed in a pouch that guards against moisture and light.", contain:true }
+    ],
+    why: [
+      { title:"Authentic aroma",   text:"Low-heat drying helps keep the natural fragrance." },
+      { title:"100% curry leaves", text:"A single-ingredient powder, with nothing added." },
+      { title:"Kitchen essential", text:"A staple of South Indian cooking, ready any day of the year." }
+    ],
+    uses: [
+      { img:"", title:"Spiced buttermilk", text:"Stir a pinch into chaas for a fragrant finish." },   // TODO: licensed photo
+      { img:"", title:"Dal & curries",     text:"Add near the end of cooking for aroma." },          // TODO: licensed photo
+      { img:"", title:"Rotis & parathas",  text:"Knead a little into the dough." },                  // TODO: licensed photo
+      { img:"images/use-tomato-soup.jpg", title:"Soups", text:"Stir in just before serving for a fragrant lift." }
+    ]
+  }
+];
+/* ===================================================================== */
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tel = n => "tel:" + n.replace(/[^\d+]/g, "");
+const wa = msg => BUSINESS.whatsapp ? `https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(msg)}` : "";
+const ph = (leaf, label="Photo coming soon") => `<div class="ph"><div><svg><use href="#${leaf}"/></svg>${label}</div></div>`;
+const tile = (it, leaf, n) => `<div class="c">${it.img
+  ? `<img src="${esc(it.img)}" alt="${esc(it.title)}" loading="lazy"${it.contain?' style="object-fit:contain;background:#efe9dc"':''}>`
+  : ph(leaf)}${n?`<span class="n">${String(n).padStart(2,'0')}</span>`:''}<b>${esc(it.title)}</b><span class="t">${esc(it.text)}</span></div>`;
+
+function card(p){
+  return `<a class="p" href="#product/${p.id}">
+    <div class="img"><img src="${esc(p.image)}" alt="${esc(p.line+' '+p.name+' '+p.subtitle)}" loading="lazy"><span class="pill">${esc(p.category)}</span></div>
+    <div class="body"><span class="line">${esc(p.line)}</span><h3>${esc(p.name)}</h3><div class="sub">${esc(p.subtitle)} · ${esc(p.size)}</div>
+      <div class="foot"><span class="price">${esc(p.price)}</span><span class="more">View product →</span></div></div></a>`;
+}
+
+const NUTRITION = `
   <section id="nutrition" style="padding-top:0"><div class="w">
     <h2>What’s in a spoon of green</h2>
-    <!-- TODO before launch: replace these literature figures with Nutrileap's own lab report values. -->
+    <!-- TODO before launch: replace these literature figures with PARNIX's own lab report values. -->
     <div class="bars">
       <h3>Calcium (mg per 100 g)</h3>
       <div class="row"><span><svg><use href="#moringa"/></svg>Moringa powder</span><div class="tr"><i style="width:100%">≈ 2,000</i></div></div>
@@ -247,215 +434,73 @@ footer .w{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
       <div class="row"><span><svg><use href="#spinach"/></svg>Spinach</span><div class="tr"><i class="o" style="width:35%"></i></div></div>
       <p class="note">Indicative values per 100 g of dry powder compared with fresh foods. Powder contains almost no water, so the comparison favours it. A typical serving is 1–2 tsp (about 2–4 g): enjoy Mycoleaf as a nutritious boost alongside a varied diet.</p>
     </div>
-  </div></section>
+  </div></section>`;
 
-  <section style="padding-top:0"><div class="w">
-    <div class="cta">
-      <div><h2>Ready to take the leap?</h2><p>Order Mycoleaf directly from us on WhatsApp.</p></div>
-      <a class="btn" id="cta-order" target="_blank" rel="noopener">Order on WhatsApp</a>
+function renderProduct(p){
+  const order = wa(`Hi PARNIX, I'd like to order ${p.name} (${p.size}).`);
+  $('page-product').innerHTML = `
+    <div class="hero" style="--h1:${p.theme.h1};--h2:${p.theme.h2}">
+      <svg class="sp a"><use href="#${p.leaf}"/></svg><svg class="sp b"><use href="#${p.leaf}"/></svg>
+      <div class="w">
+        <div>
+          <span class="tag">${esc(p.hero.tag)}</span>
+          <h1>${p.hero.title}</h1>
+          <p>${esc(p.hero.text)}</p>
+          <div class="buybar">
+            ${p.price ? `<span class="price">${esc(p.price)}</span>` : ''}<small>${esc(p.subtitle)} · ${esc(p.size)}</small>
+          </div>
+          ${order ? `<a class="btn" href="${order}" target="_blank" rel="noopener">Order on WhatsApp</a>` : `<a class="btn" href="#contact">Call to order</a>`}<a class="btn o" href="#products">All products</a>
+        </div>
+        <img class="pouch" src="${esc(p.image)}" alt="${esc(p.line+' '+p.name+' '+p.subtitle)} pouch">
+      </div>
     </div>
-  </div></section>
-</div>
-
-<!-- ======================= PRODUCTS ======================= -->
-<div class="page" id="page-products">
-  <section><div class="w">
-    <h2>Our products</h2>
-    <p class="lead">Clean, traceable nutrition from vetted partner farms. Tap a product for details or to order.</p>
-    <div class="chips" id="chips"></div>
-    <div class="products" id="grid"></div>
-  </div></section>
-
-  <section style="padding-top:0"><div class="w">
-    <h2>Easy ways to enjoy Mycoleaf</h2>
-    <p class="lead">A little goes a long way. Start with ½ tsp and build up.</p>
-    <div class="grid">
-      <div class="c"><img src="images/use-tea.jpg" alt="Moringa tea with leaves and powder" loading="lazy"><b>Moringa tea</b><span class="t">Steep ½ tsp in hot water for 3–5 minutes, strain if you like, add honey or lemon.</span></div>
-      <div class="c"><img src="images/use-dal-sambar.jpg" alt="Dal and sambar" loading="lazy"><b>Dal &amp; Sambar</b><span class="t">Stir in ½ tsp at the end of cooking.</span></div>
-      <div class="c"><img src="images/use-soups.jpg" alt="Soup" loading="lazy"><b>Soups</b><span class="t">Finish a bowl with a pinch of green.</span></div>
-      <div class="c"><img src="images/use-smoothies.jpg" alt="Green smoothie" loading="lazy"><b>Smoothies</b><span class="t">Blend 1 tsp with banana, mango or yogurt.</span></div>
-      <div class="c"><img src="images/use-dosa-idli.jpg" alt="Dosa" loading="lazy"><b>Dosa &amp; Idli batter</b><span class="t">Mix into the batter before fermenting or cooking.</span></div>
-      <div class="c"><img src="images/use-stir-fry.jpg" alt="Vegetable stir-fry" loading="lazy"><b>Vegetable stir-fry</b><span class="t">Sprinkle over just before serving.</span></div>
-      <div class="c"><img src="images/use-chutney.jpg" alt="Coconut chutney" loading="lazy"><b>Chutney &amp; dips</b><span class="t">Blend into coconut chutney or curd dips.</span></div>
-    </div>
-  </div></section>
-</div>
-
-<!-- ======================= ABOUT ======================= -->
-<div class="page" id="page-about">
-  <section><div class="w">
-    <h2>About Nutrileap</h2>
-    <div class="c about">
-      <p class="quote">We bridge the gap between clean agriculture and modern nutritional science, built on institutional rigor and deep-rooted trust.</p>
-      <p>Founded by a multidisciplinary team uniting doctoral-level R&amp;D and engineering precision with an experienced member in finance and SME banking, we approach everyday wellness with uncompromising governance, scalability, and quality control.</p>
-      <p>As farmers at heart, we understand what true raw-material integrity looks like. Rather than mass-procuring, we partner directly with vetted farms to source clean, nutrient-dense ingredients. Every batch is backed by full farm-to-formulation traceability, validated efficacy, and clean-label transparency.</p>
-      <div class="pills"><span>Farm-to-formulation traceability</span><span>Validated efficacy</span><span>Clean-label transparency</span></div>
-    </div>
-    <div class="promise">
-      <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/></svg></div><div><b>Low-heat dehydrated</b><span class="t">Gentle drying keeps colour, aroma and nutrients intact.</span></div></div>
-      <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22V10M12 10c0-4 3-7 8-7 0 5-3 8-8 7zM12 13c0-3-2.5-5.5-7-5.5 0 4 2.5 6 7 5.5z"/></svg></div><div><b>100% pure leaflets</b><span class="t">Only Moringa oleifera leaflets. No stalks, fillers or additives.</span></div></div>
-      <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7 15h10"/></svg></div><div><b>Lab-tested purity</b><span class="t">Every batch checked before it reaches you.</span></div></div>
-    </div>
-  </div></section>
-</div>
-
-<!-- ======================= CONTACT ======================= -->
-<div class="page" id="page-contact">
-  <section><div class="w">
-    <h2>Get in touch</h2>
-    <p class="lead">For orders, bulk and retail enquiries, or questions about our products, reach us any way you like.</p>
-    <div class="contacts" id="contacts"></div>
-  </div></section>
-</div>
-</main>
-
-<footer><div class="w">
-  <span>© <span id="yr"></span> Nutrileap · Mycoleaf™</span>
-  <span>Store airtight in a cool, dry place. Use within 6 months of opening.</span>
-</div></footer>
-
-<a class="fab" id="fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
-</a>
-
-<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
-  <div class="box" role="dialog" aria-modal="true"><button class="x" onclick="closeModal()" aria-label="Close">×</button><div id="mc"></div></div>
-</div>
-
-<script>
-/* =====================================================================
-   EDIT YOUR DETAILS HERE
-   ===================================================================== */
-const BUSINESS = {
-  name: "Nutrileap",
-  phone: "+91 00000 00000",          // TODO
-  whatsapp: "910000000000",          // TODO: country code + number, no + or spaces
-  email: "hello@nutrileap.in",       // TODO
-  address: "Street, Area, City – PIN", // TODO
-  mapsLink: "https://maps.google.com/?q=Nutrileap",
-  hours: "Mon–Sat, 9:30 AM – 6:30 PM"
-};
-
-/* Product catalogue.
-   image: path inside the images/ folder ("" shows a placeholder)
-   comingSoon: true shows a "Coming soon" badge and an "Notify me" button */
-const PRODUCTS = [
-  {
-    name: "Mycoleaf",
-    subtitle: "Dehydrated Moringa Leaf Powder",
-    category: "Superfood powders",
-    size: "200 g pouch",
-    price: "₹ ___",                    // TODO: set price
-    image: "images/mycoleaf-pouch.jpg",
-    short: "100% pure Moringa oleifera leaflets, low-heat dried and sieved silky fine.",
-    details: [
-      "100% pure Moringa oleifera leaflets, no stalks or fillers",
-      "Low-heat dehydrated to keep colour and nutrients",
-      "Lab-tested purity, every batch",
-      "Culinary & smoothie superfood: tea, dal, soups, smoothies, batters",
-      "Serving: ½–2 tsp a day",
-      "100% vegetarian"
-    ]
-  },
-  { name:"Product Name", subtitle:"Short descriptor", category:"Superfood powders", size:"___ g", price:"₹ ___", image:"", comingSoon:true,
-    short:"One-line description of the upcoming product.", details:["Key feature one","Key feature two"] },
-  { name:"Product Name", subtitle:"Short descriptor", category:"Herbal blends", size:"___ g", price:"₹ ___", image:"", comingSoon:true,
-    short:"One-line description of the upcoming product.", details:["Key feature one","Key feature two"] },
-  { name:"Product Name", subtitle:"Short descriptor", category:"Herbal blends", size:"___ g", price:"₹ ___", image:"", comingSoon:true,
-    short:"One-line description of the upcoming product.", details:["Key feature one","Key feature two"] },
-];
-/* ===================================================================== */
-
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const wa = msg => `https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(msg)}`;
-const PH = `<div class="ph"><div><svg><use href="#sprig"/></svg>Product photo</div></div>`;
-const pic = p => p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name + ' ' + (p.subtitle||''))}" loading="lazy">` : PH;
+    <div class="w crumb"><a href="#products">← Products</a> / ${esc(p.name)}</div>
+    ${p.process.length ? `<section><div class="w"><h2>From our partner farms</h2><div class="grid five">${p.process.map((s,i)=>tile(s,p.leaf,i+1)).join('')}</div></div></section>` : ''}
+    <section${p.process.length?' style="padding-top:0"':''}><div class="w"><h2>Why PARNIX ${esc(p.name.replace('™',''))}</h2>
+      <div class="grid">${p.why.map(w=>`<div class="c why"><b>${esc(w.title)}</b><span class="t">${esc(w.text)}</span></div>`).join('')}</div></div></section>
+    ${p.nutrition ? NUTRITION : ''}
+    <section style="padding-top:0"><div class="w"><h2>Easy ways to enjoy it</h2>
+      <div class="grid">${p.uses.map(u=>tile(u,p.leaf)).join('')}</div></div></section>
+    <section style="padding-top:0"><div class="w"><h2>More from PARNIX</h2>
+      <div class="products">${PRODUCTS.filter(x=>x.id!==p.id).map(card).join('')}</div></div></section>`;
+}
 
 /* ---------- routing ---------- */
 function route(){
-  const id = location.hash.slice(1) || 'home';
-  const target = document.getElementById('page-' + id);
-  if (!target) {                         // in-page anchors such as #nutrition
-    const el = document.getElementById(id);
-    if (el) { showPage(el.closest('.page').id.replace('page-','')); el.scrollIntoView(); }
-    else showPage('home');
-    return;
+  const h = location.hash.slice(1) || 'home';
+  if (h.startsWith('product/')) {
+    const p = PRODUCTS.find(x => x.id === h.split('/')[1]);
+    if (p) { renderProduct(p); show('product', 'products'); scrollTo(0,0); return; }
   }
-  showPage(id); window.scrollTo(0,0);
+  if ($('page-' + h)) { show(h, h); scrollTo(0,0); return; }
+  const el = $(h);                         // in-page anchor, e.g. #nutrition
+  if (el && el.closest('.page')) { el.scrollIntoView(); return; }
+  show('home', 'home');
 }
-function showPage(id){
-  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + id));
-  document.querySelectorAll('.links a').forEach(a => a.classList.toggle('active', a.dataset.page === id));
+function show(page, nav){
+  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + page));
+  document.querySelectorAll('.links a').forEach(a => a.classList.toggle('active', a.dataset.page === nav));
   document.querySelector('.links').classList.remove('open');
 }
 addEventListener('hashchange', route);
 
-/* ---------- catalogue ---------- */
-let cat = 'All';
-function chips(){
-  const cats = ['All', ...new Set(PRODUCTS.map(p => p.category))];
-  const el = document.getElementById('chips');
-  el.innerHTML = cats.map(c => `<button class="chip${c===cat?' active':''}">${esc(c)}</button>`).join('');
-  el.querySelectorAll('.chip').forEach((b,i) => b.onclick = () => { cat = cats[i]; chips(); grid(); });
-}
-function grid(){
-  document.getElementById('grid').innerHTML = PRODUCTS.map((p,i) => ({p,i}))
-    .filter(({p}) => cat==='All' || p.category===cat)
-    .map(({p,i}) => `
-    <article class="p" onclick="openModal(${i})" tabindex="0" onkeydown="if(event.key==='Enter')openModal(${i})">
-      <div class="img">${pic(p)}<span class="pill${p.comingSoon?' soon':''}">${p.comingSoon?'Coming soon':esc(p.category)}</span></div>
-      <div class="body">
-        <h3>${esc(p.name)}</h3>
-        <div class="sub">${esc(p.subtitle)}</div>
-        <div class="foot"><span class="price">${p.comingSoon?'':esc(p.price)}</span><span class="more">${p.comingSoon?'Learn more →':'Details →'}</span></div>
-      </div>
-    </article>`).join('');
-}
-function openModal(i){
-  const p = PRODUCTS[i];
-  const msg = p.comingSoon ? `Hi Nutrileap, please notify me when ${p.name} is available.` : `Hi Nutrileap, I'd like to order ${p.name} (${p.size}).`;
-  document.getElementById('mc').innerHTML = `
-    <div class="hd"><div class="img">${pic(p)}</div>
-      <div><h3 style="font-size:1.6rem;color:var(--g);margin:6px 0 2px">${esc(p.name)}</h3>
-        <div style="color:var(--mut)">${esc(p.subtitle)}</div>
-        <div class="meta"><span>${esc(p.category)}</span><span>${esc(p.size)}</span>${p.comingSoon?'<span>Coming soon</span>':''}</div>
-        ${p.comingSoon?'':`<div class="price" style="font-size:1.3rem">${esc(p.price)}</div>`}
-      </div></div>
-    <div class="bd">
-      <p style="margin:0">${esc(p.short)}</p>
-      <ul>${(p.details||[]).map(d => `<li>${esc(d)}</li>`).join('')}</ul>
-      <div style="margin-top:14px">
-        <a class="btn" target="_blank" rel="noopener" href="${wa(msg)}">${p.comingSoon?'Notify me on WhatsApp':'Order on WhatsApp'}</a>
-        <a class="btn line" href="mailto:${BUSINESS.email}?subject=${encodeURIComponent('Enquiry: ' + p.name)}">Email us</a>
-      </div>
-    </div>`;
-  document.getElementById('modal').classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function closeModal(){ document.getElementById('modal').classList.remove('open'); document.body.style.overflow = ''; }
-addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
-
 /* ---------- contact ---------- */
 function contacts(){
   const I = d => `<div class="ic"><svg viewBox="0 0 24 24">${d}</svg></div>`;
-  const items = [
-    { href:`tel:${BUSINESS.phone.replace(/\s/g,'')}`, k:'Call', v:BUSINESS.phone, i:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>' },
-    { href:wa('Hi Nutrileap, I found you via your business card.'), ext:1, k:'WhatsApp', v:'Chat with us', i:'<path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/>' },
-    { href:`mailto:${BUSINESS.email}`, k:'Email', v:BUSINESS.email, i:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/>' },
-    { href:BUSINESS.mapsLink, ext:1, k:'Visit', v:BUSINESS.address, i:'<path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>' },
-    { k:'Business hours', v:BUSINESS.hours, i:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>' },
-  ];
-  document.getElementById('contacts').innerHTML = items.map(c => c.href
-    ? `<a href="${c.href}"${c.ext?' target="_blank" rel="noopener"':''}>${I(c.i)}<div><small>${c.k}</small>${esc(c.v)}</div></a>`
-    : `<div class="cc">${I(c.i)}<div><small>${c.k}</small>${esc(c.v)}</div></div>`).join('');
+  const phoneIc = '<use href="#phone"/>';
+  let html = BUSINESS.phones.map(n => `<a href="${tel(n)}">${I(phoneIc)}<div><small>Call</small><b>${esc(n.replace('+91 ',''))}</b></div></a>`).join('');
+  if (BUSINESS.whatsapp) html += `<a href="${wa('Hi PARNIX, I found you via your business card.')}" target="_blank" rel="noopener">${I('<path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/>')}<div><small>WhatsApp</small><b>Chat with us</b></div></a>`;
+  if (BUSINESS.email) html += `<a href="mailto:${BUSINESS.email}">${I('<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/>')}<div><small>Email</small><b>${esc(BUSINESS.email)}</b></div></a>`;
+  $('contacts').innerHTML = html;
 }
 
 /* ---------- init ---------- */
-const hello = wa('Hi Nutrileap, I found you via your business card.');
-document.getElementById('fab').href = hello;
-document.getElementById('cta-order').href = wa("Hi Nutrileap, I'd like to order Mycoleaf (200 g).");
-document.getElementById('yr').textContent = new Date().getFullYear();
-chips(); grid(); contacts(); route();
+$('trio').innerHTML = [PRODUCTS[1], PRODUCTS[2], PRODUCTS[0]].map(p => `<img src="${esc(p.image)}" alt="${esc(p.line+' '+p.name)} pouch">`).join('');
+$('home-products').innerHTML = PRODUCTS.map(card).join('');
+$('grid').innerHTML = PRODUCTS.map(card).join('');
+$('home-process').innerHTML = PRODUCTS[0].process.map((s,i) => tile(s, 'moringa-leaf', i+1)).join('');
+$('yr').textContent = new Date().getFullYear();
+contacts(); route();
 </script>
 </body>
 </html>
