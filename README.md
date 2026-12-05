@@ -1,4 +1,4 @@
-# Yperix website
+# Yperiix website
 
 Static single-page site: Home, Products (+ a page per product), About Us, Contact.
 Live at https://ssnandish.github.io/Atlas/
